@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component managing audio upload, processing, and results display with state management for the mastering workflow including new mastering controls state.",
+  "frontend/src/types/audio.ts": "TypeScript type definitions for audio files, metadata, processing models, mastering controls, audio effects (reverb, 8D, slow motion, auto-tune), playback speed options (with playbackSpeed now accepting any number for micro speed adjustments), and export formats.",
+  "frontend/src/components/Header.tsx": "Application header with branding and title display.",
+  "frontend/src/components/Footer.tsx": "Footer component with tagline and attribution including caffeine.ai link.",
+  "frontend/src/components/UploadSection.tsx": "File upload interface with drag-and-drop support, model selection (Default/SHWMJC/Custom), and hero section with tagline.",
+  "frontend/src/components/ProcessingSection.tsx": "Processing status display showing progress, current stage, and file information during audio mastering, now passing mastering controls to the audio processor.",
+  "frontend/src/components/ResultsSection.tsx": "Results display with seamless A/B audio comparison, real-time mastering controls, audio effects toggles, playback speed control with micro speed adjustment meter (0.9x-1.1x in 0.01 steps), live track metadata with editable fields, export format selection, waveform visualization, LUFS meter, and download functionality preserving all active effects and speed modifications including micro adjustments.",
+  "frontend/src/components/WaveformVisualizer.tsx": "Canvas-based waveform visualization showing original (top) and enhanced (bottom) audio with playback progress indicator and visual highlighting of the currently active version during seamless A/B comparison.",
+  "frontend/src/components/LUFSMeter.tsx": "Real-time LUFS loudness meter with quality indicators and streaming platform reference values.",
+  "frontend/src/lib/audioProcessor.ts": "Web Audio API processing engine implementing compression, EQ, stereo widening, noise reduction, audio effects (reverb with ConvolverNode, 8D audio, auto-tune), playback speed control, BPM/key detection, audio analysis, and multi-format encoding with effect preservation in exports; exports createReverbImpulse function for use in components.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration to fetch and manage audio metadata.",
+  "frontend/src/index.css": "Global styles with dark DAW-style theme using deep purple (oklch(0.488 0.243 264.376)) as primary color and dark gray backgrounds.",
+  "frontend/src/components/MasteringControlsPanel.tsx": "New component providing three control groups (Mastering Intensity, Stereo Widening, Noise Reduction) with radio button selectors in a dark-themed DAW-style layout."
+}
